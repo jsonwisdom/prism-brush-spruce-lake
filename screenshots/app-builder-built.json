@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Living Ledger",
+      "hasCanvas": false,
+      "bodyTextLen": 798,
+      "bodyTextHash": "e653249d2c142cf836b63bb538613de403dd75550ea59a61bbd46a1e5a106e47",
+      "bodyTextPrefix": "Living Ledger JAY BUILT THIS OPERATOR GRADE Found Dual Organism ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Living Ledger",
+      "hasCanvas": false,
+      "bodyTextLen": 783,
+      "bodyTextHash": "9974b531687ba6d7cf0aea576a298d98098d7c8dfa0f6d76b1dd3bbbcccf08dd",
+      "bodyTextPrefix": "Living Ledger JAY BUILT THIS Found Dual Organism Way Back Record",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
